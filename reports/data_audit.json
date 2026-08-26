@@ -1,0 +1,1280 @@
+{
+  "category1_public_validation": {
+    "annotations": 11323,
+    "categories": {
+      "bipolar forceps": 1798,
+      "cadiere forceps": 1871,
+      "clip applier": 258,
+      "force bipolar": 781,
+      "grasping retractor": 185,
+      "monopolar curved scissor": 2833,
+      "needle driver": 3584,
+      "vessel sealer": 13
+    },
+    "coco_files": 7,
+    "declared_categories": [
+      "bipolar dissector",
+      "bipolar forceps",
+      "cadiere forceps",
+      "clip applier",
+      "force bipolar",
+      "grasping retractor",
+      "monopolar curved scissor",
+      "needle driver",
+      "permanent cautery hook spatula",
+      "prograsp forceps",
+      "stapler",
+      "suction irrigator",
+      "tip up fenestrated grasper",
+      "vessel sealer"
+    ],
+    "dimensions": {
+      "640x512": 5178
+    },
+    "gc_files": 7,
+    "images": 5178,
+    "images_without_boxes": 0,
+    "invalid_or_out_of_bounds_boxes": 0,
+    "per_video": [
+      {
+        "annotations": 2490,
+        "gc_boxes": 2490,
+        "images": 1058,
+        "images_without_boxes": 0,
+        "sample": "1"
+      },
+      {
+        "annotations": 752,
+        "gc_boxes": 752,
+        "images": 378,
+        "images_without_boxes": 0,
+        "sample": "2"
+      },
+      {
+        "annotations": 761,
+        "gc_boxes": 761,
+        "images": 297,
+        "images_without_boxes": 0,
+        "sample": "3"
+      },
+      {
+        "annotations": 1494,
+        "gc_boxes": 1494,
+        "images": 512,
+        "images_without_boxes": 0,
+        "sample": "4"
+      },
+      {
+        "annotations": 2551,
+        "gc_boxes": 2551,
+        "images": 960,
+        "images_without_boxes": 0,
+        "sample": "5"
+      },
+      {
+        "annotations": 1691,
+        "gc_boxes": 1691,
+        "images": 1102,
+        "images_without_boxes": 0,
+        "sample": "6"
+      },
+      {
+        "annotations": 1584,
+        "gc_boxes": 1584,
+        "images": 871,
+        "images_without_boxes": 0,
+        "sample": "7"
+      }
+    ],
+    "unused_declared_categories": [
+      "bipolar dissector",
+      "permanent cautery hook spatula",
+      "prograsp forceps",
+      "stapler",
+      "suction irrigator",
+      "tip up fenestrated grasper"
+    ],
+    "video_bytes": 171880765,
+    "video_duration_seconds": 5240.0,
+    "videos": 7
+  },
+  "category2_public_samples": {
+    "answer_words": {
+      "count": 55,
+      "max": 12,
+      "mean": 6.363636363636363,
+      "median": 7,
+      "min": 1,
+      "sum": 350
+    },
+    "cases": 11,
+    "question_words": {
+      "count": 11,
+      "max": 10,
+      "mean": 7.545454545454546,
+      "median": 8,
+      "min": 5,
+      "sum": 83
+    },
+    "questions": 11,
+    "reference_answers": 55,
+    "references_per_question": {
+      "5": 11
+    },
+    "rows": [
+      {
+        "case": "case122",
+        "question": "Are there forceps being used here?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case123",
+        "question": "Is a large needle driver among the listed tools?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case124",
+        "question": "What type of forceps is mentioned?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case125",
+        "question": "Is a suture required in this surgical step?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case126",
+        "question": "Was a large needle driver used in this clip?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case127",
+        "question": "What organ is being manipulated?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case128",
+        "question": "Is a needle driver involved in the procedure?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case129",
+        "question": "What procedure is this summary describing?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case130",
+        "question": "What is the purpose of using forceps in this procedure?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case131",
+        "question": "Is tissue being cut during this clip?",
+        "references": 5,
+        "video_present": true
+      },
+      {
+        "case": "case132",
+        "question": "Was a large needle driver used during the surgery?",
+        "references": 5,
+        "video_present": true
+      }
+    ],
+    "video_bytes": 196511001,
+    "video_duration_seconds": 330.0,
+    "videos": 11
+  },
+  "generated_from": "/mnt/5385e3d3-fb4b-4846-8f72-55998fc781fb",
+  "issues": {
+    "by_issue": {
+      "duplicates_ignoring_index_case": 155,
+      "exact_duplicate_rows": 154,
+      "invalid_interval": 816,
+      "overlapping_task_intervals": 47
+    },
+    "by_severity": {
+      "warning": 1172
+    },
+    "events": 1172,
+    "rows_by_issue": {
+      "duplicates_ignoring_index_case": 3216,
+      "exact_duplicate_rows": 1823,
+      "invalid_interval": 816,
+      "overlapping_task_intervals": 47
+    }
+  },
+  "labels24": {
+    "cases": 155,
+    "descriptions": {},
+    "files": 310,
+    "task": {
+      "coverage": {
+        "annotated_union_seconds": 751733.7110896666,
+        "cases_with_overlap": 10,
+        "gap_seconds": 2264304.905577,
+        "overlap_seconds": 6407.889112999989,
+        "video_seconds": 3016038.6166666667
+      },
+      "duplicate_rows": 0,
+      "empty_labels": 12,
+      "exact_duplicate_rows": 0,
+      "exact_unique_rows": 1178,
+      "invalid_intervals": 7,
+      "labels": {
+        "other": {
+          "cases": 7,
+          "count": 12,
+          "max": 1803.8899999999994,
+          "mean": 591.8754608333329,
+          "median": 404.1400000000003,
+          "min": 70.7599999999984,
+          "sum": 7102.505529999995
+        },
+        "range of motion": {
+          "cases": 51,
+          "count": 52,
+          "max": 1126.5399999999972,
+          "mean": 375.0282692307691,
+          "median": 340.9499999999998,
+          "min": 104.88999999999987,
+          "sum": 19501.469999999994
+        },
+        "rectal artery/vein": {
+          "cases": 135,
+          "count": 201,
+          "max": 2148.8309999999983,
+          "mean": 671.9272722537312,
+          "median": 628.7000000000007,
+          "min": 54.0,
+          "sum": 135057.38172299997
+        },
+        "retraction and collision avoidance": {
+          "cases": 92,
+          "count": 97,
+          "max": 786.5200000000004,
+          "mean": 218.4456907216495,
+          "median": 171.53999999999996,
+          "min": 30.649999999999636,
+          "sum": 21189.232
+        },
+        "skills application": {
+          "cases": 54,
+          "count": 54,
+          "max": 2071.16,
+          "mean": 1024.1649111111112,
+          "median": 992.8340000000026,
+          "min": 404.84999999999854,
+          "sum": 55304.90520000001
+        },
+        "suspensory ligaments": {
+          "cases": 132,
+          "count": 132,
+          "max": 1712.699999999999,
+          "mean": 658.6951060580807,
+          "median": 577.4249999999993,
+          "min": 77.1669996666642,
+          "sum": 86947.75399966665
+        },
+        "suturing": {
+          "cases": 149,
+          "count": 484,
+          "max": 3076.6499999999996,
+          "mean": 570.162861053719,
+          "median": 487.8850000000016,
+          "min": 82.22539999999998,
+          "sum": 275958.82474999997
+        },
+        "uterine horn": {
+          "cases": 139,
+          "count": 139,
+          "max": 2138.7199999999993,
+          "mean": 1130.0685395683452,
+          "median": 1109.7099999999991,
+          "min": 169.3099999999995,
+          "sum": 157079.52699999997
+        }
+      },
+      "raw_label_variants": {
+        "other": {
+          "<blank>": 12
+        },
+        "range of motion": {
+          "Range of motion": 53
+        },
+        "rectal artery/vein": {
+          "Rectal artery/vein": 202
+        },
+        "retraction and collision avoidance": {
+          "Retraction and collision avoidance": 97
+        },
+        "skills application": {
+          "Skills application": 54
+        },
+        "suspensory ligaments": {
+          "Suspensory ligaments": 133
+        },
+        "suturing": {
+          "Suturing": 487
+        },
+        "uterine horn": {
+          "Uterine horn": 140
+        }
+      },
+      "rows": 1178,
+      "schema_variants": {
+        "index|start_part|start_time|stop_part|stop_time|groundtruth_taskname": 155
+      },
+      "unique_rows": 1178
+    },
+    "tool": {
+      "arms": {
+        "USM1": 1781,
+        "USM2": 1366,
+        "USM3": 3269,
+        "USM4": 2469
+      },
+      "commercial_names_by_label": {
+        "bipolar dissector": {
+          "Curved Bipolar Dissector": 2,
+          "Maryland Dissector, Single Site": 2
+        },
+        "bipolar forceps": {
+          "Fenestrated Bipolar Forceps": 209,
+          "Fenestrated Bipolar, Single Site": 1,
+          "Long Bipolar Grasper": 10,
+          "Maryland Bipolar Forceps": 596,
+          "Maryland Bipolar, Single Site": 1,
+          "Micro Bipolar Forceps": 2
+        },
+        "cadiere forceps": {
+          "Cadiere Forceps": 662
+        },
+        "clip applier": {
+          "Large Clip Applier": 857,
+          "Medium-Large Clip, Single Site": 13,
+          "Small Clip Applier": 25
+        },
+        "crocodile grasper": {
+          "Crocodile Grasper, Single Site": 2
+        },
+        "curved scissors": {
+          "Curved Scissors, Single Site": 4
+        },
+        "force bipolar": {
+          "Force Bipolar": 97
+        },
+        "grasping retractor": {
+          "Small Grasping Retractor": 217
+        },
+        "monopolar curved scissors": {
+          "Monopolar Curved Scissors": 1369
+        },
+        "nan(camera in)": {
+          "0\u00b0 Endoscope": 480,
+          "30\u00b0 Endoscope": 797
+        },
+        "needle driver": {
+          "DeBakey Forceps": 1,
+          "Large Needle Driver": 505,
+          "Large SutureCut Needle Driver": 776,
+          "Mega Needle Driver": 394,
+          "Mega SutureCut Needle Driver": 363,
+          "Mega Suturecut Needle Driver": 2,
+          "Wristed Needle Driver SingleSite": 1
+        },
+        "other": {
+          "Unknown Instrument": 144
+        },
+        "permanent cautery hook/spatula": {
+          "Cautery Hook, Single Site": 6,
+          "Permanent Cautery Hook": 164,
+          "Permanent Cautery Spatula": 4
+        },
+        "potts scissors": {
+          "Potts Scissors": 2
+        },
+        "prograsp forceps": {
+          "ProGrasp Forceps": 509
+        },
+        "stapler": {
+          "Stapler 30 Curved-Tip": 4,
+          "Stapler 45": 93,
+          "Stapler 45 Curved-Tip": 3,
+          "SureForm Stapler 45": 21,
+          "SureForm Stapler 60": 260
+        },
+        "suction irrigator": {
+          "EndoWrist Suction Irrigator": 23
+        },
+        "synchroseal": {
+          "SynchroSeal": 15
+        },
+        "tenaculum forceps": {
+          "Tenaculum Forceps": 2
+        },
+        "tip-up fenestrated grasper": {
+          "Tip-Up Fenestrated Grasper": 22
+        },
+        "vessel sealer": {
+          "Vessel Sealer": 1,
+          "Vessel Sealer Extend": 224
+        }
+      },
+      "duplicate_rows": 3216,
+      "empty_labels": 144,
+      "exact_duplicate_rows": 0,
+      "exact_unique_rows": 12101,
+      "invalid_intervals": 398,
+      "labels": {
+        "bipolar dissector": {
+          "cases": 1,
+          "count": 2,
+          "max": 2881.9299999999994,
+          "mean": 1630.9634999999996,
+          "median": 1630.9634999999996,
+          "min": 379.997,
+          "sum": 3261.926999999999
+        },
+        "bipolar forceps": {
+          "cases": 151,
+          "count": 781,
+          "max": 22547.216666666667,
+          "mean": 1510.2828480580451,
+          "median": 1354.2000000000007,
+          "min": 3.899999999999636,
+          "sum": 1179530.9043333333
+        },
+        "cadiere forceps": {
+          "cases": 147,
+          "count": 599,
+          "max": 24090.2,
+          "mean": 2293.882239287702,
+          "median": 1557.3999999999996,
+          "min": 3.2000000000007276,
+          "sum": 1374035.4613333333
+        },
+        "clip applier": {
+          "cases": 143,
+          "count": 892,
+          "max": 22547.216666666667,
+          "mean": 125.25127130044842,
+          "median": 30.085000000000036,
+          "min": 3.0,
+          "sum": 111724.13399999999
+        },
+        "crocodile grasper": {
+          "cases": 1,
+          "count": 2,
+          "max": 1591.683000000001,
+          "mean": 1250.0915000000005,
+          "median": 1250.0915000000005,
+          "min": 908.5,
+          "sum": 2500.183000000001
+        },
+        "curved scissors": {
+          "cases": 1,
+          "count": 4,
+          "max": 221.60000000000036,
+          "mean": 85.26250000000027,
+          "median": 49.12500000000091,
+          "min": 21.19999999999891,
+          "sum": 341.0500000000011
+        },
+        "force bipolar": {
+          "cases": 52,
+          "count": 83,
+          "max": 23077.766666666666,
+          "mean": 2346.386032128514,
+          "median": 1255.268,
+          "min": 7.600000000000364,
+          "sum": 194750.04066666667
+        },
+        "grasping retractor": {
+          "cases": 143,
+          "count": 209,
+          "max": 23077.766666666666,
+          "mean": 1926.7810845295055,
+          "median": 1687.6000000000004,
+          "min": 3.0510000000001583,
+          "sum": 402697.24666666664
+        },
+        "monopolar curved scissors": {
+          "cases": 152,
+          "count": 1342,
+          "max": 23077.766666666666,
+          "mean": 770.2879739195231,
+          "median": 300.125,
+          "min": 3.0499999999999545,
+          "sum": 1033726.461
+        },
+        "nan(camera in)": {
+          "cases": 153,
+          "count": 1176,
+          "max": 25711.516666666666,
+          "mean": 3787.7613353174606,
+          "median": 1288.9000000000015,
+          "min": 1.8999999999996362,
+          "sum": 4454407.330333333
+        },
+        "needle driver": {
+          "cases": 152,
+          "count": 1986,
+          "max": 25711.516666666666,
+          "mean": 1391.7121943605237,
+          "median": 673.8899999999999,
+          "min": 1.5,
+          "sum": 2763940.418
+        },
+        "other": {
+          "cases": 62,
+          "count": 129,
+          "max": 24200.916666666668,
+          "mean": 5955.669684754522,
+          "median": 1469.096999999998,
+          "min": 0.083,
+          "sum": 768281.3893333334
+        },
+        "permanent cautery hook/spatula": {
+          "cases": 68,
+          "count": 151,
+          "max": 22547.216666666667,
+          "mean": 887.5745894039735,
+          "median": 419.90000000000146,
+          "min": 6.299999999999272,
+          "sum": 134023.763
+        },
+        "potts scissors": {
+          "cases": 1,
+          "count": 2,
+          "max": 321.7000000000007,
+          "mean": 219.64999999999964,
+          "median": 219.64999999999964,
+          "min": 117.59999999999854,
+          "sum": 439.2999999999993
+        },
+        "prograsp forceps": {
+          "cases": 141,
+          "count": 476,
+          "max": 24471.7,
+          "mean": 1578.936680672269,
+          "median": 559.7,
+          "min": 4.339999999999918,
+          "sum": 751573.86
+        },
+        "stapler": {
+          "cases": 116,
+          "count": 379,
+          "max": 919.7999999999993,
+          "mean": 165.17598768689538,
+          "median": 140.40000000000146,
+          "min": 2.2999999999992724,
+          "sum": 62601.69933333335
+        },
+        "suction irrigator": {
+          "cases": 15,
+          "count": 21,
+          "max": 864.5410000000011,
+          "mean": 244.32528571428605,
+          "median": 167.11399999999776,
+          "min": 4.900000000001455,
+          "sum": 5130.831000000007
+        },
+        "synchroseal": {
+          "cases": 10,
+          "count": 14,
+          "max": 1178.6000000000004,
+          "mean": 472.3285714285715,
+          "median": 325.75,
+          "min": 25.599999999998545,
+          "sum": 6612.6
+        },
+        "tenaculum forceps": {
+          "cases": 1,
+          "count": 2,
+          "max": 333.8999999999978,
+          "mean": 200.79999999999927,
+          "median": 200.79999999999927,
+          "min": 67.70000000000073,
+          "sum": 401.59999999999854
+        },
+        "tip-up fenestrated grasper": {
+          "cases": 8,
+          "count": 14,
+          "max": 6970.490666666667,
+          "mean": 1300.5141190476195,
+          "median": 658.8000000000002,
+          "min": 62.0,
+          "sum": 18207.197666666674
+        },
+        "vessel sealer": {
+          "cases": 138,
+          "count": 223,
+          "max": 21728.116666666665,
+          "mean": 973.7203677130044,
+          "median": 523.5200000000002,
+          "min": 2.899999999997817,
+          "sum": 217139.642
+        }
+      },
+      "rows": 12101,
+      "schema_variants": {
+        "index|install_case_part|install_case_time|uninstall_case_part|uninstall_case_time|arm|commercial_toolname|groundtruth_toolname": 155
+      },
+      "unique_rows": 8885
+    },
+    "version": 24
+  },
+  "labels25": {
+    "cases": 155,
+    "descriptions": {
+      "case_field_mismatches": 0,
+      "nonempty_rows_after_deduplication": 1735,
+      "unique_descriptions": 21,
+      "unique_task_description_pairs": 26,
+      "word_count": {
+        "count": 1735,
+        "max": 132,
+        "mean": 65.37809798270894,
+        "median": 60,
+        "min": 9,
+        "sum": 113431
+      }
+    },
+    "files": 310,
+    "task": {
+      "coverage": {
+        "annotated_union_seconds": 784554.6971196666,
+        "cases_with_overlap": 37,
+        "gap_seconds": 2231483.919547,
+        "overlap_seconds": 193003.383113,
+        "video_seconds": 3016038.6166666667
+      },
+      "duplicate_rows": 1823,
+      "empty_labels": 0,
+      "exact_duplicate_rows": 1823,
+      "exact_unique_rows": 1850,
+      "invalid_intervals": 13,
+      "labels": {
+        "other": {
+          "cases": 35,
+          "count": 52,
+          "max": 2734.0999999999985,
+          "mean": 410.3004788461539,
+          "median": 132.72500000000082,
+          "min": 19.18000000000029,
+          "sum": 21335.624900000003
+        },
+        "range of motion": {
+          "cases": 51,
+          "count": 76,
+          "max": 1126.5399999999972,
+          "mean": 358.2722368421051,
+          "median": 336.355,
+          "min": 104.88999999999987,
+          "sum": 27228.689999999988
+        },
+        "rectal artery/vein": {
+          "cases": 135,
+          "count": 288,
+          "max": 2148.8309999999983,
+          "mean": 646.8445370243055,
+          "median": 604.2000000000007,
+          "min": 10.099999999998545,
+          "sum": 186291.22666299998
+        },
+        "retraction and collision avoidance": {
+          "cases": 93,
+          "count": 245,
+          "max": 786.5200000000004,
+          "mean": 183.42703673469393,
+          "median": 156.70999999999913,
+          "min": 30.649999999999636,
+          "sum": 44939.62400000001
+        },
+        "skills application": {
+          "cases": 60,
+          "count": 94,
+          "max": 2071.16,
+          "mean": 993.4740864893616,
+          "median": 984.085000000001,
+          "min": 70.7599999999984,
+          "sum": 93386.56413
+        },
+        "suspensory ligaments": {
+          "cases": 132,
+          "count": 188,
+          "max": 1712.699999999999,
+          "mean": 656.0968829769502,
+          "median": 581.9000000000005,
+          "min": 77.1669996666642,
+          "sum": 123346.21399966664
+        },
+        "suturing": {
+          "cases": 149,
+          "count": 691,
+          "max": 3076.6499999999996,
+          "mean": 561.1731283357453,
+          "median": 494.5,
+          "min": 82.22539999999998,
+          "sum": 387770.63168
+        },
+        "uterine horn": {
+          "cases": 139,
+          "count": 203,
+          "max": 2138.7199999999993,
+          "mean": 1115.5004384236452,
+          "median": 1071.0299999999988,
+          "min": 169.3099999999995,
+          "sum": 226446.58899999995
+        }
+      },
+      "raw_label_variants": {
+        "other": {
+          "other": 53
+        },
+        "range of motion": {
+          "Range of motion": 36,
+          "range of motion": 42
+        },
+        "rectal artery/vein": {
+          "Rectal artery/vein": 147,
+          "rectal artery/vein": 143
+        },
+        "retraction and collision avoidance": {
+          "Retraction and collision avoidance": 133,
+          "retraction and collision avoidance": 113
+        },
+        "skills application": {
+          "Skills application": 47,
+          "skills application": 47
+        },
+        "suspensory ligaments": {
+          "Suspensory ligaments": 110,
+          "suspensory ligaments": 80
+        },
+        "suturing": {
+          "Suturing": 389,
+          "suturing": 306
+        },
+        "uterine horn": {
+          "Uterine horn": 111,
+          "uterine horn": 93
+        }
+      },
+      "rows": 3673,
+      "schema_variants": {
+        "index|start_part|start_time|stop_part|stop_time|duration|taskname|groundtruth_taskname|matched_description|case": 155
+      },
+      "unique_rows": 1850
+    },
+    "tool": {
+      "arms": {
+        "USM1": 1781,
+        "USM2": 1366,
+        "USM3": 3269,
+        "USM4": 2469
+      },
+      "commercial_names_by_label": {
+        "bipolar dissector": {
+          "Curved Bipolar Dissector": 2,
+          "Maryland Dissector, Single Site": 2
+        },
+        "bipolar forceps": {
+          "Fenestrated Bipolar Forceps": 209,
+          "Fenestrated Bipolar, Single Site": 1,
+          "Long Bipolar Grasper": 10,
+          "Maryland Bipolar Forceps": 596,
+          "Maryland Bipolar, Single Site": 1,
+          "Micro Bipolar Forceps": 2
+        },
+        "cadiere forceps": {
+          "Cadiere Forceps": 662
+        },
+        "clip applier": {
+          "Large Clip Applier": 857,
+          "Medium-Large Clip, Single Site": 13,
+          "Small Clip Applier": 25
+        },
+        "crocodile grasper": {
+          "Crocodile Grasper, Single Site": 2
+        },
+        "curved scissors": {
+          "Curved Scissors, Single Site": 4
+        },
+        "force bipolar": {
+          "Force Bipolar": 97
+        },
+        "grasping retractor": {
+          "Small Grasping Retractor": 217
+        },
+        "monopolar curved scissors": {
+          "Monopolar Curved Scissors": 1369
+        },
+        "nan(camera in)": {
+          "0\u00b0 Endoscope": 480,
+          "30\u00b0 Endoscope": 797
+        },
+        "needle driver": {
+          "DeBakey Forceps": 1,
+          "Large Needle Driver": 505,
+          "Large SutureCut Needle Driver": 776,
+          "Mega Needle Driver": 394,
+          "Mega SutureCut Needle Driver": 363,
+          "Mega Suturecut Needle Driver": 2,
+          "Wristed Needle Driver SingleSite": 1
+        },
+        "other": {
+          "Unknown Instrument": 144
+        },
+        "permanent cautery hook/spatula": {
+          "Cautery Hook, Single Site": 6,
+          "Permanent Cautery Hook": 164,
+          "Permanent Cautery Spatula": 4
+        },
+        "potts scissors": {
+          "Potts Scissors": 2
+        },
+        "prograsp forceps": {
+          "ProGrasp Forceps": 509
+        },
+        "stapler": {
+          "Stapler 30 Curved-Tip": 4,
+          "Stapler 45": 93,
+          "Stapler 45 Curved-Tip": 3,
+          "SureForm Stapler 45": 21,
+          "SureForm Stapler 60": 260
+        },
+        "suction irrigator": {
+          "EndoWrist Suction Irrigator": 23
+        },
+        "synchroseal": {
+          "SynchroSeal": 15
+        },
+        "tenaculum forceps": {
+          "Tenaculum Forceps": 2
+        },
+        "tip-up fenestrated grasper": {
+          "Tip-Up Fenestrated Grasper": 22
+        },
+        "vessel sealer": {
+          "Vessel Sealer": 1,
+          "Vessel Sealer Extend": 224
+        }
+      },
+      "duplicate_rows": 0,
+      "empty_labels": 144,
+      "exact_duplicate_rows": 0,
+      "exact_unique_rows": 8885,
+      "invalid_intervals": 398,
+      "labels": {
+        "bipolar dissector": {
+          "cases": 1,
+          "count": 2,
+          "max": 2881.9299999999994,
+          "mean": 1630.9634999999996,
+          "median": 1630.9634999999996,
+          "min": 379.997,
+          "sum": 3261.926999999999
+        },
+        "bipolar forceps": {
+          "cases": 151,
+          "count": 781,
+          "max": 22547.216666666667,
+          "mean": 1510.2828480580451,
+          "median": 1354.2000000000007,
+          "min": 3.899999999999636,
+          "sum": 1179530.9043333333
+        },
+        "cadiere forceps": {
+          "cases": 147,
+          "count": 599,
+          "max": 24090.2,
+          "mean": 2293.882239287702,
+          "median": 1557.3999999999996,
+          "min": 3.2000000000007276,
+          "sum": 1374035.4613333333
+        },
+        "clip applier": {
+          "cases": 143,
+          "count": 892,
+          "max": 22547.216666666667,
+          "mean": 125.25127130044842,
+          "median": 30.085000000000036,
+          "min": 3.0,
+          "sum": 111724.13399999999
+        },
+        "crocodile grasper": {
+          "cases": 1,
+          "count": 2,
+          "max": 1591.683000000001,
+          "mean": 1250.0915000000005,
+          "median": 1250.0915000000005,
+          "min": 908.5,
+          "sum": 2500.183000000001
+        },
+        "curved scissors": {
+          "cases": 1,
+          "count": 4,
+          "max": 221.60000000000036,
+          "mean": 85.26250000000027,
+          "median": 49.12500000000091,
+          "min": 21.19999999999891,
+          "sum": 341.0500000000011
+        },
+        "force bipolar": {
+          "cases": 52,
+          "count": 83,
+          "max": 23077.766666666666,
+          "mean": 2346.386032128514,
+          "median": 1255.268,
+          "min": 7.600000000000364,
+          "sum": 194750.04066666667
+        },
+        "grasping retractor": {
+          "cases": 143,
+          "count": 209,
+          "max": 23077.766666666666,
+          "mean": 1926.7810845295055,
+          "median": 1687.6000000000004,
+          "min": 3.0510000000001583,
+          "sum": 402697.24666666664
+        },
+        "monopolar curved scissors": {
+          "cases": 152,
+          "count": 1342,
+          "max": 23077.766666666666,
+          "mean": 770.2879739195231,
+          "median": 300.125,
+          "min": 3.0499999999999545,
+          "sum": 1033726.461
+        },
+        "nan(camera in)": {
+          "cases": 153,
+          "count": 1176,
+          "max": 25711.516666666666,
+          "mean": 3787.7613353174606,
+          "median": 1288.9000000000015,
+          "min": 1.8999999999996362,
+          "sum": 4454407.330333333
+        },
+        "needle driver": {
+          "cases": 152,
+          "count": 1986,
+          "max": 25711.516666666666,
+          "mean": 1391.7121943605237,
+          "median": 673.8899999999999,
+          "min": 1.5,
+          "sum": 2763940.418
+        },
+        "other": {
+          "cases": 62,
+          "count": 129,
+          "max": 24200.916666666668,
+          "mean": 5955.669684754522,
+          "median": 1469.096999999998,
+          "min": 0.083,
+          "sum": 768281.3893333334
+        },
+        "permanent cautery hook/spatula": {
+          "cases": 68,
+          "count": 151,
+          "max": 22547.216666666667,
+          "mean": 887.5745894039735,
+          "median": 419.90000000000146,
+          "min": 6.299999999999272,
+          "sum": 134023.763
+        },
+        "potts scissors": {
+          "cases": 1,
+          "count": 2,
+          "max": 321.7000000000007,
+          "mean": 219.64999999999964,
+          "median": 219.64999999999964,
+          "min": 117.59999999999854,
+          "sum": 439.2999999999993
+        },
+        "prograsp forceps": {
+          "cases": 141,
+          "count": 476,
+          "max": 24471.7,
+          "mean": 1578.936680672269,
+          "median": 559.7,
+          "min": 4.339999999999918,
+          "sum": 751573.86
+        },
+        "stapler": {
+          "cases": 116,
+          "count": 379,
+          "max": 919.7999999999993,
+          "mean": 165.17598768689538,
+          "median": 140.40000000000146,
+          "min": 2.2999999999992724,
+          "sum": 62601.69933333335
+        },
+        "suction irrigator": {
+          "cases": 15,
+          "count": 21,
+          "max": 864.5410000000011,
+          "mean": 244.32528571428605,
+          "median": 167.11399999999776,
+          "min": 4.900000000001455,
+          "sum": 5130.831000000007
+        },
+        "synchroseal": {
+          "cases": 10,
+          "count": 14,
+          "max": 1178.6000000000004,
+          "mean": 472.3285714285715,
+          "median": 325.75,
+          "min": 25.599999999998545,
+          "sum": 6612.6
+        },
+        "tenaculum forceps": {
+          "cases": 1,
+          "count": 2,
+          "max": 333.8999999999978,
+          "mean": 200.79999999999927,
+          "median": 200.79999999999927,
+          "min": 67.70000000000073,
+          "sum": 401.59999999999854
+        },
+        "tip-up fenestrated grasper": {
+          "cases": 8,
+          "count": 14,
+          "max": 6970.490666666667,
+          "mean": 1300.5141190476195,
+          "median": 658.8000000000002,
+          "min": 62.0,
+          "sum": 18207.197666666674
+        },
+        "vessel sealer": {
+          "cases": 138,
+          "count": 223,
+          "max": 21728.116666666665,
+          "mean": 973.7203677130044,
+          "median": 523.5200000000002,
+          "min": 2.899999999997817,
+          "sum": 217139.642
+        }
+      },
+      "rows": 8885,
+      "schema_variants": {
+        "install_case_part|install_case_time|uninstall_case_part|uninstall_case_time|arm|commercial_toolname|groundtruth_toolname|case": 155
+      },
+      "unique_rows": 8885
+    },
+    "version": 25
+  },
+  "video": {
+    "bytes": 347721788665,
+    "cases": 155,
+    "codecs": {
+      "avc1": 280
+    },
+    "duration_seconds": 3016038.6166666667,
+    "file_duration_seconds": {
+      "count": 280,
+      "max": 26995.283333333333,
+      "mean": 10771.566488095239,
+      "median": 10344.358333333334,
+      "min": 24.816666666666666,
+      "sum": 3016038.6166666667
+    },
+    "file_size_bytes": {
+      "count": 280,
+      "max": 1991892642,
+      "mean": 1241863530.9464285,
+      "median": 1446355974.5,
+      "min": 687863,
+      "sum": 347721788665
+    },
+    "fps": {
+      "count": 280,
+      "max": 60.00000000000001,
+      "mean": 60.0,
+      "median": 60.0,
+      "min": 59.99999999999999,
+      "sum": 16800.0
+    },
+    "frames": 180962317,
+    "invalid_mp4": 0,
+    "macos_sidecars": 280,
+    "partial_download_files": [
+      {
+        "bytes": 1935398673,
+        "path": "surgvu24_videos_only/surgvu24/case_071/case_video_000_001.mp4_.gstmp"
+      }
+    ],
+    "parts_per_case": {
+      "case_000": 1,
+      "case_001": 1,
+      "case_002": 2,
+      "case_003": 2,
+      "case_004": 2,
+      "case_005": 1,
+      "case_006": 2,
+      "case_007": 2,
+      "case_008": 1,
+      "case_009": 2,
+      "case_010": 2,
+      "case_011": 2,
+      "case_012": 2,
+      "case_013": 2,
+      "case_014": 2,
+      "case_015": 1,
+      "case_016": 2,
+      "case_017": 2,
+      "case_018": 2,
+      "case_019": 1,
+      "case_020": 2,
+      "case_021": 2,
+      "case_022": 2,
+      "case_023": 1,
+      "case_024": 2,
+      "case_025": 2,
+      "case_026": 2,
+      "case_027": 2,
+      "case_028": 2,
+      "case_029": 1,
+      "case_030": 2,
+      "case_031": 2,
+      "case_032": 2,
+      "case_033": 2,
+      "case_034": 1,
+      "case_035": 1,
+      "case_036": 2,
+      "case_037": 2,
+      "case_038": 2,
+      "case_039": 2,
+      "case_040": 2,
+      "case_041": 2,
+      "case_042": 2,
+      "case_043": 2,
+      "case_044": 1,
+      "case_045": 1,
+      "case_046": 1,
+      "case_047": 2,
+      "case_048": 2,
+      "case_049": 2,
+      "case_050": 2,
+      "case_051": 2,
+      "case_052": 1,
+      "case_053": 2,
+      "case_054": 2,
+      "case_055": 2,
+      "case_056": 2,
+      "case_057": 2,
+      "case_058": 2,
+      "case_059": 1,
+      "case_060": 2,
+      "case_061": 2,
+      "case_062": 1,
+      "case_063": 2,
+      "case_064": 2,
+      "case_065": 2,
+      "case_066": 2,
+      "case_067": 2,
+      "case_068": 2,
+      "case_069": 2,
+      "case_070": 2,
+      "case_071": 1,
+      "case_072": 2,
+      "case_073": 2,
+      "case_074": 2,
+      "case_075": 2,
+      "case_076": 2,
+      "case_077": 2,
+      "case_078": 1,
+      "case_079": 2,
+      "case_080": 2,
+      "case_081": 1,
+      "case_082": 2,
+      "case_083": 2,
+      "case_084": 2,
+      "case_085": 2,
+      "case_086": 2,
+      "case_087": 2,
+      "case_088": 2,
+      "case_089": 2,
+      "case_090": 2,
+      "case_091": 2,
+      "case_092": 2,
+      "case_093": 2,
+      "case_094": 2,
+      "case_095": 2,
+      "case_096": 2,
+      "case_097": 2,
+      "case_098": 2,
+      "case_099": 1,
+      "case_100": 2,
+      "case_101": 2,
+      "case_102": 2,
+      "case_103": 2,
+      "case_104": 2,
+      "case_105": 1,
+      "case_106": 2,
+      "case_107": 1,
+      "case_108": 2,
+      "case_109": 2,
+      "case_110": 2,
+      "case_111": 2,
+      "case_112": 2,
+      "case_113": 2,
+      "case_114": 2,
+      "case_115": 2,
+      "case_116": 2,
+      "case_117": 2,
+      "case_118": 2,
+      "case_119": 2,
+      "case_120": 2,
+      "case_121": 2,
+      "case_122": 1,
+      "case_123": 1,
+      "case_124": 2,
+      "case_125": 1,
+      "case_126": 1,
+      "case_127": 1,
+      "case_128": 2,
+      "case_129": 2,
+      "case_130": 2,
+      "case_131": 2,
+      "case_132": 2,
+      "case_133": 2,
+      "case_134": 2,
+      "case_135": 2,
+      "case_136": 2,
+      "case_137": 2,
+      "case_138": 2,
+      "case_139": 2,
+      "case_140": 2,
+      "case_141": 2,
+      "case_142": 2,
+      "case_143": 1,
+      "case_144": 1,
+      "case_145": 2,
+      "case_146": 2,
+      "case_147": 1,
+      "case_148": 2,
+      "case_149": 2,
+      "case_150": 2,
+      "case_151": 2,
+      "case_152": 2,
+      "case_153": 2,
+      "case_154": 2
+    },
+    "real_files": 280,
+    "resolutions": {
+      "1280x720": 280
+    },
+    "valid_mp4": 280
+  }
+}

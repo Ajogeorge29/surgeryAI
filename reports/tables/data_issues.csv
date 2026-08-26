@@ -1,0 +1,1173 @@
+severity,version,case,file,issue,count,details
+warning,24,case_000,tools.csv,duplicates_ignoring_index_case,4,rows differ only in bookkeeping columns
+warning,24,case_000,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_000,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_000,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_001,tools.csv,duplicates_ignoring_index_case,26,rows differ only in bookkeeping columns
+warning,24,case_002,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_003,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_004,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_005,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_005,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_005,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_005,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_006,tools.csv,duplicates_ignoring_index_case,13,rows differ only in bookkeeping columns
+warning,24,case_007,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_008,tools.csv,duplicates_ignoring_index_case,28,rows differ only in bookkeeping columns
+warning,24,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_009,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_010,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_011,tools.csv,duplicates_ignoring_index_case,28,rows differ only in bookkeeping columns
+warning,24,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_012,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_013,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_014,tools.csv,duplicates_ignoring_index_case,30,rows differ only in bookkeeping columns
+warning,24,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_015,tools.csv,duplicates_ignoring_index_case,5,rows differ only in bookkeeping columns
+warning,24,case_015,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_016,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_016,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_016,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_016,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_017,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_018,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_019,tools.csv,duplicates_ignoring_index_case,8,rows differ only in bookkeeping columns
+warning,24,case_020,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_021,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_022,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_023,tools.csv,duplicates_ignoring_index_case,10,rows differ only in bookkeeping columns
+warning,24,case_023,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_023,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_024,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_025,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_026,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_027,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_028,tools.csv,duplicates_ignoring_index_case,34,rows differ only in bookkeeping columns
+warning,24,case_029,tools.csv,duplicates_ignoring_index_case,8,rows differ only in bookkeeping columns
+warning,24,case_030,tools.csv,duplicates_ignoring_index_case,3,rows differ only in bookkeeping columns
+warning,24,case_031,tools.csv,duplicates_ignoring_index_case,28,rows differ only in bookkeeping columns
+warning,24,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_032,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_033,tasks.csv,overlapping_task_intervals,1,1108.046 seconds
+warning,24,case_033,tools.csv,duplicates_ignoring_index_case,28,rows differ only in bookkeeping columns
+warning,24,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_034,tools.csv,duplicates_ignoring_index_case,4,rows differ only in bookkeeping columns
+warning,24,case_035,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_036,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_037,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_038,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_039,tools.csv,duplicates_ignoring_index_case,29,rows differ only in bookkeeping columns
+warning,24,case_040,tools.csv,duplicates_ignoring_index_case,17,rows differ only in bookkeeping columns
+warning,24,case_041,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_042,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_042,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_042,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_042,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_043,tasks.csv,overlapping_task_intervals,1,1042.905 seconds
+warning,24,case_043,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_044,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_044,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_044,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_044,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_045,tools.csv,duplicates_ignoring_index_case,18,rows differ only in bookkeeping columns
+warning,24,case_046,tools.csv,duplicates_ignoring_index_case,15,rows differ only in bookkeeping columns
+warning,24,case_046,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_046,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_047,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_048,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_049,tasks.csv,overlapping_task_intervals,1,142.685 seconds
+warning,24,case_049,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_050,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_051,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_052,tools.csv,duplicates_ignoring_index_case,6,rows differ only in bookkeeping columns
+warning,24,case_052,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_052,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_053,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_054,tasks.csv,overlapping_task_intervals,1,122.490 seconds
+warning,24,case_054,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_054,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_054,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_055,tasks.csv,invalid_interval,1,negative local timestamp
+warning,24,case_055,tasks.csv,overlapping_task_intervals,1,0.033 seconds
+warning,24,case_055,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_056,tasks.csv,overlapping_task_intervals,1,96.400 seconds
+warning,24,case_056,tools.csv,duplicates_ignoring_index_case,19,rows differ only in bookkeeping columns
+warning,24,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_057,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_058,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_059,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_060,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_060,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_060,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_060,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_061,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_062,tools.csv,duplicates_ignoring_index_case,4,rows differ only in bookkeeping columns
+warning,24,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_063,tasks.csv,overlapping_task_intervals,1,658.110 seconds
+warning,24,case_063,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_064,tools.csv,duplicates_ignoring_index_case,30,rows differ only in bookkeeping columns
+warning,24,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_065,tools.csv,duplicates_ignoring_index_case,29,rows differ only in bookkeeping columns
+warning,24,case_066,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_066,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_066,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_066,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_067,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_068,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_069,tools.csv,duplicates_ignoring_index_case,26,rows differ only in bookkeeping columns
+warning,24,case_069,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_069,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_070,tools.csv,duplicates_ignoring_index_case,15,rows differ only in bookkeeping columns
+warning,24,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,24,case_072,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_073,tasks.csv,overlapping_task_intervals,1,125.430 seconds
+warning,24,case_073,tools.csv,duplicates_ignoring_index_case,28,rows differ only in bookkeeping columns
+warning,24,case_073,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_073,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_073,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_074,tools.csv,duplicates_ignoring_index_case,32,rows differ only in bookkeeping columns
+warning,24,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_075,tools.csv,duplicates_ignoring_index_case,30,rows differ only in bookkeeping columns
+warning,24,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_076,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_077,tasks.csv,overlapping_task_intervals,1,2520.390 seconds
+warning,24,case_077,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_078,tools.csv,duplicates_ignoring_index_case,19,rows differ only in bookkeeping columns
+warning,24,case_079,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_080,tools.csv,duplicates_ignoring_index_case,29,rows differ only in bookkeeping columns
+warning,24,case_081,tools.csv,duplicates_ignoring_index_case,17,rows differ only in bookkeeping columns
+warning,24,case_082,tools.csv,duplicates_ignoring_index_case,28,rows differ only in bookkeeping columns
+warning,24,case_083,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_084,tools.csv,duplicates_ignoring_index_case,19,rows differ only in bookkeeping columns
+warning,24,case_085,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_086,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_087,tools.csv,duplicates_ignoring_index_case,12,rows differ only in bookkeeping columns
+warning,24,case_088,tools.csv,duplicates_ignoring_index_case,28,rows differ only in bookkeeping columns
+warning,24,case_089,tools.csv,duplicates_ignoring_index_case,18,rows differ only in bookkeeping columns
+warning,24,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_090,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_091,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_092,tools.csv,duplicates_ignoring_index_case,18,rows differ only in bookkeeping columns
+warning,24,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_093,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_094,tools.csv,duplicates_ignoring_index_case,26,rows differ only in bookkeeping columns
+warning,24,case_094,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_095,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_096,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_096,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_096,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_096,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_097,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_098,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_099,tools.csv,duplicates_ignoring_index_case,10,rows differ only in bookkeeping columns
+warning,24,case_100,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_100,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_100,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_101,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_102,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_102,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_102,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_103,tools.csv,duplicates_ignoring_index_case,19,rows differ only in bookkeeping columns
+warning,24,case_104,tools.csv,duplicates_ignoring_index_case,29,rows differ only in bookkeeping columns
+warning,24,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_105,tools.csv,duplicates_ignoring_index_case,11,rows differ only in bookkeeping columns
+warning,24,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_106,tools.csv,duplicates_ignoring_index_case,26,rows differ only in bookkeeping columns
+warning,24,case_107,tools.csv,duplicates_ignoring_index_case,8,rows differ only in bookkeeping columns
+warning,24,case_108,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_108,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_108,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_108,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_109,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_110,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_111,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_112,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_113,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_114,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_115,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_116,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_117,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_118,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_118,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_118,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_119,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_120,tools.csv,duplicates_ignoring_index_case,29,rows differ only in bookkeeping columns
+warning,24,case_120,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_120,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_121,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_122,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_123,tools.csv,duplicates_ignoring_index_case,10,rows differ only in bookkeeping columns
+warning,24,case_124,tools.csv,duplicates_ignoring_index_case,15,rows differ only in bookkeeping columns
+warning,24,case_125,tools.csv,duplicates_ignoring_index_case,17,rows differ only in bookkeeping columns
+warning,24,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_126,tools.csv,duplicates_ignoring_index_case,13,rows differ only in bookkeeping columns
+warning,24,case_127,tools.csv,duplicates_ignoring_index_case,21,rows differ only in bookkeeping columns
+warning,24,case_127,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_127,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_127,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_128,tools.csv,duplicates_ignoring_index_case,25,rows differ only in bookkeeping columns
+warning,24,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_129,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_130,tools.csv,duplicates_ignoring_index_case,26,rows differ only in bookkeeping columns
+warning,24,case_130,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_130,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_131,tools.csv,duplicates_ignoring_index_case,27,rows differ only in bookkeeping columns
+warning,24,case_132,tools.csv,duplicates_ignoring_index_case,23,rows differ only in bookkeeping columns
+warning,24,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_133,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_134,tools.csv,duplicates_ignoring_index_case,17,rows differ only in bookkeeping columns
+warning,24,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_135,tools.csv,duplicates_ignoring_index_case,19,rows differ only in bookkeeping columns
+warning,24,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_136,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_136,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_136,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_137,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_138,tools.csv,duplicates_ignoring_index_case,13,rows differ only in bookkeeping columns
+warning,24,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_139,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_140,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_140,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_141,tools.csv,duplicates_ignoring_index_case,17,rows differ only in bookkeeping columns
+warning,24,case_142,tools.csv,duplicates_ignoring_index_case,24,rows differ only in bookkeeping columns
+warning,24,case_142,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_142,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_143,tools.csv,duplicates_ignoring_index_case,16,rows differ only in bookkeeping columns
+warning,24,case_144,tools.csv,duplicates_ignoring_index_case,14,rows differ only in bookkeeping columns
+warning,24,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_145,tools.csv,duplicates_ignoring_index_case,26,rows differ only in bookkeeping columns
+warning,24,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_146,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_147,tools.csv,duplicates_ignoring_index_case,13,rows differ only in bookkeeping columns
+warning,24,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_148,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_149,tools.csv,duplicates_ignoring_index_case,18,rows differ only in bookkeeping columns
+warning,24,case_149,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_149,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_149,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_150,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_151,tools.csv,duplicates_ignoring_index_case,20,rows differ only in bookkeeping columns
+warning,24,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_152,tasks.csv,invalid_interval,1,non-positive interval
+warning,24,case_152,tools.csv,duplicates_ignoring_index_case,22,rows differ only in bookkeeping columns
+warning,24,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_153,tasks.csv,overlapping_task_intervals,1,591.400 seconds
+warning,24,case_153,tools.csv,duplicates_ignoring_index_case,29,rows differ only in bookkeeping columns
+warning,24,case_154,tools.csv,duplicates_ignoring_index_case,19,rows differ only in bookkeeping columns
+warning,24,case_154,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_154,tools.csv,invalid_interval,1,non-positive interval
+warning,24,case_154,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_000,tasks.csv,exact_duplicate_rows,1,deduplicate within each file
+warning,25,case_000,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_000,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_000,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_001,tasks.csv,exact_duplicate_rows,14,deduplicate within each file
+warning,25,case_001,tasks.csv,overlapping_task_intervals,1,4221.992 seconds
+warning,25,case_002,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_003,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_003,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_004,tasks.csv,exact_duplicate_rows,11,deduplicate within each file
+warning,25,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_004,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_005,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_005,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_005,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_005,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_006,tasks.csv,exact_duplicate_rows,3,deduplicate within each file
+warning,25,case_007,tasks.csv,exact_duplicate_rows,11,deduplicate within each file
+warning,25,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_007,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_008,tasks.csv,exact_duplicate_rows,28,deduplicate within each file
+warning,25,case_008,tasks.csv,overlapping_task_intervals,1,5063.900 seconds
+warning,25,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_008,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_009,tasks.csv,exact_duplicate_rows,12,deduplicate within each file
+warning,25,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_009,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_010,tasks.csv,exact_duplicate_rows,21,deduplicate within each file
+warning,25,case_010,tasks.csv,overlapping_task_intervals,1,5451.311 seconds
+warning,25,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_010,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_011,tasks.csv,exact_duplicate_rows,2,deduplicate within each file
+warning,25,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_011,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_012,tasks.csv,exact_duplicate_rows,24,deduplicate within each file
+warning,25,case_012,tasks.csv,overlapping_task_intervals,1,4771.820 seconds
+warning,25,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_012,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_013,tasks.csv,exact_duplicate_rows,29,deduplicate within each file
+warning,25,case_013,tasks.csv,invalid_interval,1,negative local timestamp
+warning,25,case_013,tasks.csv,overlapping_task_intervals,1,6355.569 seconds
+warning,25,case_014,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_014,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_015,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_015,tasks.csv,overlapping_task_intervals,1,2332.750 seconds
+warning,25,case_015,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_016,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_016,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_016,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_016,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_017,tasks.csv,exact_duplicate_rows,2,deduplicate within each file
+warning,25,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_017,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_018,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_018,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_019,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_020,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_020,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_021,tasks.csv,exact_duplicate_rows,34,deduplicate within each file
+warning,25,case_021,tasks.csv,invalid_interval,1,non-positive interval
+warning,25,case_021,tasks.csv,overlapping_task_intervals,1,4678.398 seconds
+warning,25,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_021,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_022,tasks.csv,exact_duplicate_rows,7,deduplicate within each file
+warning,25,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_022,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_023,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_023,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_023,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_024,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_024,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_025,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_026,tasks.csv,exact_duplicate_rows,3,deduplicate within each file
+warning,25,case_027,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_027,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_028,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_029,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_030,tasks.csv,exact_duplicate_rows,3,deduplicate within each file
+warning,25,case_031,tasks.csv,exact_duplicate_rows,12,deduplicate within each file
+warning,25,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_031,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_032,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_033,tasks.csv,exact_duplicate_rows,29,deduplicate within each file
+warning,25,case_033,tasks.csv,overlapping_task_intervals,1,5140.548 seconds
+warning,25,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_033,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_034,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_034,tasks.csv,overlapping_task_intervals,1,2700.550 seconds
+warning,25,case_035,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_036,tasks.csv,exact_duplicate_rows,12,deduplicate within each file
+warning,25,case_037,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_037,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_038,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_039,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_040,tasks.csv,exact_duplicate_rows,27,deduplicate within each file
+warning,25,case_040,tasks.csv,overlapping_task_intervals,1,6079.321 seconds
+warning,25,case_041,tasks.csv,exact_duplicate_rows,12,deduplicate within each file
+warning,25,case_042,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_042,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_042,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_042,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_043,tasks.csv,exact_duplicate_rows,21,deduplicate within each file
+warning,25,case_043,tasks.csv,overlapping_task_intervals,1,3291.034 seconds
+warning,25,case_044,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_044,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_044,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_044,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_046,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_046,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_046,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_047,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_047,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_048,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_048,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_049,tasks.csv,exact_duplicate_rows,46,deduplicate within each file
+warning,25,case_049,tasks.csv,overlapping_task_intervals,1,5534.242 seconds
+warning,25,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_049,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_050,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_050,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_051,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_051,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_052,tasks.csv,exact_duplicate_rows,3,deduplicate within each file
+warning,25,case_052,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_052,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_053,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_054,tasks.csv,exact_duplicate_rows,29,deduplicate within each file
+warning,25,case_054,tasks.csv,overlapping_task_intervals,1,5901.194 seconds
+warning,25,case_054,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_054,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_055,tasks.csv,exact_duplicate_rows,48,deduplicate within each file
+warning,25,case_055,tasks.csv,invalid_interval,1,negative local timestamp
+warning,25,case_055,tasks.csv,overlapping_task_intervals,1,6748.523 seconds
+warning,25,case_056,tasks.csv,exact_duplicate_rows,30,deduplicate within each file
+warning,25,case_056,tasks.csv,overlapping_task_intervals,1,6884.702 seconds
+warning,25,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_056,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_057,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_057,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_058,tasks.csv,exact_duplicate_rows,3,deduplicate within each file
+warning,25,case_059,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_059,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_060,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_060,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_060,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_060,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_061,tasks.csv,exact_duplicate_rows,16,deduplicate within each file
+warning,25,case_061,tasks.csv,overlapping_task_intervals,1,4971.363 seconds
+warning,25,case_062,tasks.csv,exact_duplicate_rows,2,deduplicate within each file
+warning,25,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_062,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_063,tasks.csv,exact_duplicate_rows,35,deduplicate within each file
+warning,25,case_063,tasks.csv,overlapping_task_intervals,1,7266.493 seconds
+warning,25,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_063,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_064,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_064,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_065,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_066,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_066,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_066,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_066,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_067,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_067,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_068,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_069,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_069,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_069,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_070,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_070,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_071,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_071,tools.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_072,tasks.csv,exact_duplicate_rows,20,deduplicate within each file
+warning,25,case_072,tasks.csv,overlapping_task_intervals,1,4628.528 seconds
+warning,25,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_072,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_073,tasks.csv,exact_duplicate_rows,26,deduplicate within each file
+warning,25,case_073,tasks.csv,invalid_interval,1,non-positive interval
+warning,25,case_073,tasks.csv,overlapping_task_intervals,1,5261.628 seconds
+warning,25,case_073,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_073,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_073,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_074,tasks.csv,exact_duplicate_rows,29,deduplicate within each file
+warning,25,case_074,tasks.csv,invalid_interval,1,non-positive interval
+warning,25,case_074,tasks.csv,overlapping_task_intervals,1,5693.036 seconds
+warning,25,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_074,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_075,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_075,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_076,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_076,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_077,tasks.csv,exact_duplicate_rows,11,deduplicate within each file
+warning,25,case_077,tasks.csv,overlapping_task_intervals,1,7379.685 seconds
+warning,25,case_078,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_079,tasks.csv,exact_duplicate_rows,24,deduplicate within each file
+warning,25,case_079,tasks.csv,overlapping_task_intervals,1,5729.023 seconds
+warning,25,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_079,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_080,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_081,tasks.csv,exact_duplicate_rows,16,deduplicate within each file
+warning,25,case_081,tasks.csv,overlapping_task_intervals,1,2587.187 seconds
+warning,25,case_082,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_083,tasks.csv,exact_duplicate_rows,1,deduplicate within each file
+warning,25,case_084,tasks.csv,exact_duplicate_rows,24,deduplicate within each file
+warning,25,case_084,tasks.csv,overlapping_task_intervals,1,6702.714 seconds
+warning,25,case_085,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_085,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_086,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_087,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_088,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_089,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_089,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_090,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_091,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_092,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_092,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_093,tasks.csv,exact_duplicate_rows,24,deduplicate within each file
+warning,25,case_093,tasks.csv,overlapping_task_intervals,1,4132.702 seconds
+warning,25,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_093,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_094,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_094,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_095,tasks.csv,exact_duplicate_rows,15,deduplicate within each file
+warning,25,case_096,tasks.csv,exact_duplicate_rows,12,deduplicate within each file
+warning,25,case_096,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_096,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_096,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_097,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_098,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_098,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_099,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_100,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_100,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_100,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_101,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_102,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_102,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_102,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_103,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_104,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_104,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_105,tasks.csv,exact_duplicate_rows,3,deduplicate within each file
+warning,25,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_105,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_106,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_106,tasks.csv,invalid_interval,1,referenced video part is missing
+warning,25,case_107,tasks.csv,exact_duplicate_rows,2,deduplicate within each file
+warning,25,case_108,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_108,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_108,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_108,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_109,tasks.csv,exact_duplicate_rows,34,deduplicate within each file
+warning,25,case_109,tasks.csv,overlapping_task_intervals,1,7564.797 seconds
+warning,25,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_109,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_110,tasks.csv,exact_duplicate_rows,36,deduplicate within each file
+warning,25,case_110,tasks.csv,overlapping_task_intervals,1,6759.030 seconds
+warning,25,case_111,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_111,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_112,tasks.csv,exact_duplicate_rows,2,deduplicate within each file
+warning,25,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_112,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_113,tasks.csv,exact_duplicate_rows,12,deduplicate within each file
+warning,25,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_113,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_114,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_114,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_115,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_116,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_116,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_117,tasks.csv,exact_duplicate_rows,11,deduplicate within each file
+warning,25,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_117,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_118,tasks.csv,exact_duplicate_rows,8,deduplicate within each file
+warning,25,case_118,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_118,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_119,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_120,tasks.csv,exact_duplicate_rows,12,deduplicate within each file
+warning,25,case_120,tasks.csv,overlapping_task_intervals,1,0.750 seconds
+warning,25,case_120,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_120,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_121,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_121,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_122,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_122,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_123,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_124,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_125,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_125,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_126,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_127,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_127,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_127,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_127,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_128,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_128,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_129,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_129,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_130,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_130,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_130,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_131,tasks.csv,exact_duplicate_rows,38,deduplicate within each file
+warning,25,case_131,tasks.csv,overlapping_task_intervals,1,4285.465 seconds
+warning,25,case_132,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_132,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_133,tasks.csv,exact_duplicate_rows,33,deduplicate within each file
+warning,25,case_133,tasks.csv,overlapping_task_intervals,1,6674.871 seconds
+warning,25,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_133,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_134,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_134,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_135,tasks.csv,exact_duplicate_rows,35,deduplicate within each file
+warning,25,case_135,tasks.csv,invalid_interval,1,negative local timestamp
+warning,25,case_135,tasks.csv,overlapping_task_intervals,1,5815.535 seconds
+warning,25,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_135,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_136,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_136,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_136,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_137,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_138,tasks.csv,exact_duplicate_rows,7,deduplicate within each file
+warning,25,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_138,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_139,tasks.csv,exact_duplicate_rows,16,deduplicate within each file
+warning,25,case_139,tasks.csv,overlapping_task_intervals,1,3828.830 seconds
+warning,25,case_140,tasks.csv,exact_duplicate_rows,6,deduplicate within each file
+warning,25,case_140,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_141,tasks.csv,exact_duplicate_rows,35,deduplicate within each file
+warning,25,case_141,tasks.csv,overlapping_task_intervals,1,8678.485 seconds
+warning,25,case_142,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_142,tasks.csv,overlapping_task_intervals,1,580.950 seconds
+warning,25,case_142,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_142,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_143,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_144,tasks.csv,exact_duplicate_rows,5,deduplicate within each file
+warning,25,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_144,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_145,tasks.csv,exact_duplicate_rows,25,deduplicate within each file
+warning,25,case_145,tasks.csv,overlapping_task_intervals,1,6146.735 seconds
+warning,25,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_145,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_146,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_146,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_147,tasks.csv,exact_duplicate_rows,4,deduplicate within each file
+warning,25,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_147,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_148,tasks.csv,exact_duplicate_rows,7,deduplicate within each file
+warning,25,case_149,tasks.csv,exact_duplicate_rows,41,deduplicate within each file
+warning,25,case_149,tasks.csv,overlapping_task_intervals,1,7655.383 seconds
+warning,25,case_149,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_149,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_149,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_150,tasks.csv,exact_duplicate_rows,1,deduplicate within each file
+warning,25,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_150,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_151,tasks.csv,exact_duplicate_rows,9,deduplicate within each file
+warning,25,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_151,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_152,tasks.csv,exact_duplicate_rows,13,deduplicate within each file
+warning,25,case_152,tasks.csv,invalid_interval,1,non-positive interval
+warning,25,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_152,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_153,tasks.csv,exact_duplicate_rows,30,deduplicate within each file
+warning,25,case_153,tasks.csv,overlapping_task_intervals,1,5504.339 seconds
+warning,25,case_154,tasks.csv,exact_duplicate_rows,10,deduplicate within each file
+warning,25,case_154,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_154,tools.csv,invalid_interval,1,non-positive interval
+warning,25,case_154,tools.csv,invalid_interval,1,non-positive interval

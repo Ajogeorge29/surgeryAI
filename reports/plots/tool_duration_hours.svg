@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="834" viewBox="0 0 1100 834">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="38" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Installed-tool interval duration</text>
+<text x="298" y="91" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">nan(camera in)</text>
+<rect x="310" y="75" width="670.00" height="22" rx="3" fill="#2563eb"/>
+<text x="988.00" y="91" font-family="sans-serif" font-size="13" fill="#111827">1,237.34 h</text>
+<text x="298" y="125" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">needle driver</text>
+<rect x="310" y="109" width="415.73" height="22" rx="3" fill="#0891b2"/>
+<text x="733.73" y="125" font-family="sans-serif" font-size="13" fill="#111827">767.76 h</text>
+<text x="298" y="159" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">cadiere forceps</text>
+<rect x="310" y="143" width="206.67" height="22" rx="3" fill="#059669"/>
+<text x="524.67" y="159" font-family="sans-serif" font-size="13" fill="#111827">381.68 h</text>
+<text x="298" y="193" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">bipolar forceps</text>
+<rect x="310" y="177" width="177.42" height="22" rx="3" fill="#65a30d"/>
+<text x="495.42" y="193" font-family="sans-serif" font-size="13" fill="#111827">327.65 h</text>
+<text x="298" y="227" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">monopolar curved scissors</text>
+<rect x="310" y="211" width="155.49" height="22" rx="3" fill="#ca8a04"/>
+<text x="473.49" y="227" font-family="sans-serif" font-size="13" fill="#111827">287.15 h</text>
+<text x="298" y="261" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">other</text>
+<rect x="310" y="245" width="115.56" height="22" rx="3" fill="#ea580c"/>
+<text x="433.56" y="261" font-family="sans-serif" font-size="13" fill="#111827">213.41 h</text>
+<text x="298" y="295" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">prograsp forceps</text>
+<rect x="310" y="279" width="113.05" height="22" rx="3" fill="#dc2626"/>
+<text x="431.05" y="295" font-family="sans-serif" font-size="13" fill="#111827">208.77 h</text>
+<text x="298" y="329" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">grasping retractor</text>
+<rect x="310" y="313" width="60.57" height="22" rx="3" fill="#9333ea"/>
+<text x="378.57" y="329" font-family="sans-serif" font-size="13" fill="#111827">111.86 h</text>
+<text x="298" y="363" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">vessel sealer</text>
+<rect x="310" y="347" width="32.66" height="22" rx="3" fill="#2563eb"/>
+<text x="350.66" y="363" font-family="sans-serif" font-size="13" fill="#111827">60.32 h</text>
+<text x="298" y="397" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">force bipolar</text>
+<rect x="310" y="381" width="29.29" height="22" rx="3" fill="#0891b2"/>
+<text x="347.29" y="397" font-family="sans-serif" font-size="13" fill="#111827">54.10 h</text>
+<text x="298" y="431" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">permanent cautery hook/spatula</text>
+<rect x="310" y="415" width="20.16" height="22" rx="3" fill="#059669"/>
+<text x="338.16" y="431" font-family="sans-serif" font-size="13" fill="#111827">37.23 h</text>
+<text x="298" y="465" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">clip applier</text>
+<rect x="310" y="449" width="16.80" height="22" rx="3" fill="#65a30d"/>
+<text x="334.80" y="465" font-family="sans-serif" font-size="13" fill="#111827">31.03 h</text>
+<text x="298" y="499" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">stapler</text>
+<rect x="310" y="483" width="9.42" height="22" rx="3" fill="#ca8a04"/>
+<text x="327.42" y="499" font-family="sans-serif" font-size="13" fill="#111827">17.39 h</text>
+<text x="298" y="533" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">tip-up fenestrated grasper</text>
+<rect x="310" y="517" width="2.74" height="22" rx="3" fill="#ea580c"/>
+<text x="320.74" y="533" font-family="sans-serif" font-size="13" fill="#111827">5.06 h</text>
+<text x="298" y="567" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">synchroseal</text>
+<rect x="310" y="551" width="0.99" height="22" rx="3" fill="#dc2626"/>
+<text x="318.99" y="567" font-family="sans-serif" font-size="13" fill="#111827">1.84 h</text>
+<text x="298" y="601" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">suction irrigator</text>
+<rect x="310" y="585" width="0.77" height="22" rx="3" fill="#9333ea"/>
+<text x="318.77" y="601" font-family="sans-serif" font-size="13" fill="#111827">1.43 h</text>
+<text x="298" y="635" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">bipolar dissector</text>
+<rect x="310" y="619" width="0.49" height="22" rx="3" fill="#2563eb"/>
+<text x="318.49" y="635" font-family="sans-serif" font-size="13" fill="#111827">0.91 h</text>
+<text x="298" y="669" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">crocodile grasper</text>
+<rect x="310" y="653" width="0.38" height="22" rx="3" fill="#0891b2"/>
+<text x="318.38" y="669" font-family="sans-serif" font-size="13" fill="#111827">0.69 h</text>
+<text x="298" y="703" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">potts scissors</text>
+<rect x="310" y="687" width="0.07" height="22" rx="3" fill="#059669"/>
+<text x="318.07" y="703" font-family="sans-serif" font-size="13" fill="#111827">0.12 h</text>
+<text x="298" y="737" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">tenaculum forceps</text>
+<rect x="310" y="721" width="0.06" height="22" rx="3" fill="#65a30d"/>
+<text x="318.06" y="737" font-family="sans-serif" font-size="13" fill="#111827">0.11 h</text>
+<text x="298" y="771" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">curved scissors</text>
+<rect x="310" y="755" width="0.05" height="22" rx="3" fill="#ca8a04"/>
+<text x="318.05" y="771" font-family="sans-serif" font-size="13" fill="#111827">0.09 h</text>
+</svg>

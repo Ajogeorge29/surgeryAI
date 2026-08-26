@@ -1,0 +1,19 @@
+{
+  "type": "Multiple 2D bounding boxes",
+  "boxes": [
+    {
+      "corners": [
+        [54.7, 95.5, 0.5],
+        [92.6, 95.5, 0.5],
+        [92.6, 136.1, 0.5],
+        [54.7, 136.1, 0.5]
+      ],
+      "name": "slice_nr_1_needle_driver",
+      "probability": 0.452
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

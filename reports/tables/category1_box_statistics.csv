@@ -1,0 +1,15 @@
+category,boxes,sample_videos,mean_area_pixels,median_area_pixels
+bipolar dissector,0,0,,
+bipolar forceps,1798,4,8282.459955506118,5100.0
+cadiere forceps,1871,4,2900.541421699626,2820.0
+clip applier,258,2,17115.143410852714,13903.0
+force bipolar,781,1,4325.0576184379,3904.0
+grasping retractor,185,1,17410.037837837837,17460.0
+monopolar curved scissor,2833,4,10244.302859159901,5056.0
+needle driver,3584,4,5370.84765625,4992.0
+permanent cautery hook spatula,0,0,,
+prograsp forceps,0,0,,
+stapler,0,0,,
+suction irrigator,0,0,,
+tip up fenestrated grasper,0,0,,
+vessel sealer,13,1,10767.0,10767.0

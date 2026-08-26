@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surgeryai"
+version = "0.1.0"
+description = "SurgVU dataset inspection and competition baseline utilities"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+video = ["opencv-python-headless>=4.10"]
+hf = ["huggingface-hub>=0.24"]
+
+[project.scripts]
+surgeryai = "surgeryai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

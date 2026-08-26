@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="188" viewBox="0 0 1100 188">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="38" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Physical video parts per case</text>
+<text x="298" y="91" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">2 part(s)</text>
+<rect x="310" y="75" width="670.00" height="22" rx="3" fill="#2563eb"/>
+<text x="988.00" y="91" font-family="sans-serif" font-size="13" fill="#111827">125.00 cases</text>
+<text x="298" y="125" text-anchor="end" font-family="sans-serif" font-size="14" fill="#374151">1 part(s)</text>
+<rect x="310" y="109" width="160.80" height="22" rx="3" fill="#0891b2"/>
+<text x="478.80" y="125" font-family="sans-serif" font-size="13" fill="#111827">30.00 cases</text>
+</svg>

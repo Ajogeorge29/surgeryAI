@@ -1,0 +1,129 @@
+{
+  "retrieved_at": "2026-08-26T18:55:50.933638+00:00",
+  "pages": [
+    {
+      "url": "https://surgvu26.grand-challenge.org/surgvu26/",
+      "status": 200,
+      "bytes": 31282,
+      "sha256": "f8e24ec3ed7d1ee1eba74d43e8ae09114ff6a7eaf450850c2efcf811627c1c3b",
+      "title": "Home - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/getting-started/",
+      "status": 200,
+      "bytes": 30270,
+      "sha256": "a6a231d1ad0839858016bb99c9163c74217e7a98fe503c93c371db5f1189f30d",
+      "title": "Getting Started - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/challenge-guidelines/",
+      "status": 200,
+      "bytes": 30472,
+      "sha256": "86e968d7294478d918e5a0ba4b3f1d38c9ec1fa9381aef67850ae7b589fc5ae7",
+      "title": "Challenge-Guidelines - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/important-dates/",
+      "status": 200,
+      "bytes": 27779,
+      "sha256": "b744535341d47d6d6451bdcb67e9b4bec27fb3573f264e40729827b6b4f1c37c",
+      "title": "Important Dates - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/challenge-categories/",
+      "status": 200,
+      "bytes": 28560,
+      "sha256": "b3f3f4e863736021d4516feca29743cd865220a60f0d4d780be0d5f78c857bee",
+      "title": "Challenge Categories - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/data-description/",
+      "status": 200,
+      "bytes": 40577,
+      "sha256": "e7f0d83781d5bd3abe206d182da2b9b98538a9c8063cde5405a0eb729507e2d3",
+      "title": "Data Description - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/evaluation-criteria/",
+      "status": 200,
+      "bytes": 37428,
+      "sha256": "85031dcf30ccfbfa1dc6d7f4c0de635e80d7dc89684edb7e23e3d472cf25975c",
+      "title": "Evaluation Criteria - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/submission-instructions/",
+      "status": 200,
+      "bytes": 41293,
+      "sha256": "b381a7c5a8f37fc206cb375213813ea93152459a6b09205eb0675367a7fb2f75",
+      "title": "Submission Instructions - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/previous-challenges-resources/",
+      "status": 200,
+      "bytes": 31654,
+      "sha256": "71b92eb24327a51fd5bfb318ba1c6e5e9c8e36e9978ff47a284217e0af224698",
+      "title": "Previous Challenges Resources - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/prizes/",
+      "status": 200,
+      "bytes": 31102,
+      "sha256": "151b013ec6d467795e73b4552047d7299b24528fcde45132c702afc2495b3524",
+      "title": "Prizes - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/organizing-committee/",
+      "status": 200,
+      "bytes": 27827,
+      "sha256": "01c982d091be217da63584d95479abaab7466259bacb9c8e629e9a9e818852ba",
+      "title": "Organizing Committee - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/contact-us/",
+      "status": 200,
+      "bytes": 27301,
+      "sha256": "702816b1863da72350c0640dd035835d49e2101c22fc4a9d1dd3bdea07e033ec",
+      "title": "Contact Us - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/data-download/",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/challenge/statistics/",
+      "status": 200,
+      "bytes": 24467,
+      "sha256": "a7e370e9b83f092ff3b3688a22a74b2c0a01c81988bca18b77470c8b6a8744cc",
+      "title": "Statistics - Surgical Visual Understanding 2026 - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/evaluation/category-1-prelim-phase/leaderboard/",
+      "status": 200,
+      "bytes": 22884,
+      "sha256": "972bbf2ec9a9b03c4da31d5efdc33a758d25e87601112f13fec45f41cb3be45e",
+      "title": "Category 1 - Prelim Phase Leaderboard - Leaderboards - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/evaluation/category-1-final-phase/leaderboard/",
+      "status": 200,
+      "bytes": 23083,
+      "sha256": "a40000abef1970d5565b650de825a4e03dffeb1ec1a35dafbf5360fa64858987",
+      "title": "Category 1 - Final Phase Leaderboard - Leaderboards - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/evaluation/category-2-prelim-phase/leaderboard/",
+      "status": 200,
+      "bytes": 23205,
+      "sha256": "48404c5215aca7eea3e7e2ded63c2697cb468a6f4fef7cb7aefe744443d4093d",
+      "title": "Category 2 - Final Phase Leaderboard - Leaderboards - Grand Challenge"
+    },
+    {
+      "url": "https://surgvu26.grand-challenge.org/evaluation/category-2-final-phase/leaderboard/",
+      "status": 200,
+      "bytes": 23000,
+      "sha256": "d35cf948f3964f901ac75da94cd1c72106eb622607d2fab704124f09096297ee",
+      "title": "Category 2 - Prelim Phase Leaderboard - Leaderboards - Grand Challenge"
+    }
+  ]
+}
